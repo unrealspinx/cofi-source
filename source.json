@@ -1,1 +1,37 @@
-{"name": "cofi", "apps": []}
+{
+  "name": "cofi",
+  "identifier": "fun.coinfinder.source",
+  "subtitle": "Coin Finder's iPhone app",
+  "iconURL": "https://raw.githubusercontent.com/unrealspinx/cofi-source/main/icon.png",
+  "tintColor": "D97757",
+  "website": "https://github.com/unrealspinx/cofi-source",
+  "apps": [
+    {
+      "name": "cofi",
+      "bundleIdentifier": "fun.coinfinder.CoFi",
+      "developerName": "Coin Finder",
+      "subtitle": "Coin Finder in your pocket",
+      "localizedDescription": "Your Coin Finder PC from anywhere through your own Tailscale tunnel: locks, quantum locks, paper trading, the autopilot, trending coins and the AI chat. No wallet, no trading.",
+      "iconURL": "https://raw.githubusercontent.com/unrealspinx/cofi-source/main/icon.png",
+      "tintColor": "D97757",
+      "category": "utilities",
+      "version": "1.24.4",
+      "versionDate": "2026-12-06",
+      "downloadURL": "https://github.com/unrealspinx/cofi-source/releases/download/v1.24.4-4/cofi.ipa",
+      "size": 226123,
+      "versions": [
+        {
+          "version": "1.24.4",
+          "buildVersion": "4",
+          "date": "2026-12-06",
+          "downloadURL": "https://github.com/unrealspinx/cofi-source/releases/download/v1.24.4-4/cofi.ipa",
+          "size": 226123,
+          "minOSVersion": "26.0",
+          "localizedDescription": "cofi 1.24.4 (build 4)"
+        }
+      ],
+      "screenshotURLs": []
+    }
+  ],
+  "news": []
+}
