@@ -15,11 +15,20 @@
       "iconURL": "https://raw.githubusercontent.com/unrealspinx/cofi-source/main/icon.png",
       "tintColor": "D97757",
       "category": "utilities",
-      "version": "1.24.21",
+      "version": "1.24.22",
       "versionDate": "2026-12-08",
-      "downloadURL": "https://github.com/unrealspinx/cofi-source/releases/download/v1.24.21-21/cofi.ipa",
-      "size": 375992,
+      "downloadURL": "https://github.com/unrealspinx/cofi-source/releases/download/v1.24.22-22/cofi.ipa",
+      "size": 380647,
       "versions": [
+        {
+          "version": "1.24.22",
+          "buildVersion": "22",
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/unrealspinx/cofi-source/releases/download/v1.24.22-22/cofi.ipa",
+          "size": 380647,
+          "minOSVersion": "26.0",
+          "localizedDescription": "cofi 1.24.22 (build 22)"
+        },
         {
           "version": "1.24.21",
           "buildVersion": "21",
@@ -100,15 +109,6 @@
           "size": 287305,
           "minOSVersion": "26.0",
           "localizedDescription": "cofi 1.24.10 (build 10)"
-        },
-        {
-          "version": "1.24.9",
-          "buildVersion": "9",
-          "date": "2026-12-06",
-          "downloadURL": "https://github.com/unrealspinx/cofi-source/releases/download/v1.24.9-9/cofi.ipa",
-          "size": 263380,
-          "minOSVersion": "26.0",
-          "localizedDescription": "cofi 1.24.9 (build 9)"
         }
       ],
       "screenshotURLs": []
